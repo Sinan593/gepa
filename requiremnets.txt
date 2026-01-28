@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+apscheduler
+dspy-ai
+openai
+sqlite3worker
+python-multipart
+python-dotenv
